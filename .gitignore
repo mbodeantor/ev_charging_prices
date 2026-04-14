@@ -1,0 +1,4 @@
+ev_prices.db
+*.log
+__pycache__/
+*.py[cod]
